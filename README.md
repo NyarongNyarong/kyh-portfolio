@@ -1,11 +1,11 @@
-# Portfolio 2025 GitHub Pages
+# Portfolio 2026 GitHub Pages
 
 이 폴더는 PDF를 페이지별 JPG 이미지로 나누어 GitHub Pages에서 보여주기 위한 정적 사이트입니다.
 
 ## 구성
 
 - `index.html`: 이미지 포트폴리오 뷰어
-- `pages/1.jpg`부터 `pages/32.jpg`: 포트폴리오 페이지 이미지
+- `pages/1.jpg`부터 `pages/nn.jpg`: 포트폴리오 페이지 이미지
 
 ## GitHub Pages에 올리는 방법
 
@@ -21,6 +21,4 @@
 
 ## 현재 이미지 상태
 
-- 총 페이지 수: 32장
-- 총 이미지 용량: 78,902,680 bytes, 약 75.2MiB
-- 각 파일은 GitHub의 100MiB 단일 파일 제한보다 작습니다.
+- 총 페이지 수: 39장
